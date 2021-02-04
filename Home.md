@@ -14,7 +14,7 @@ O seguinte paso é darlle volume, convertindo a imaxe en 2D nun obxecto en 3D. E
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_FreeCAD.png)
 
-Abrimos o proxecto co programa Ultimaker Cura, para poder xerar un arquivo coa extensión .gcode (necesario para a impresión).
+Abrimos o proxecto co programa [Ultimaker Cura](https://ultimaker.com/es/software/ultimaker-cura), para poder xerar un arquivo coa extensión .gcode (necesario para a impresión).
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Cura.png)
 
