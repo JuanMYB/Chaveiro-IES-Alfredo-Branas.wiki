@@ -1,14 +1,24 @@
 Welcome to the Chaveiro-IES-Alfredo-Branas wiki!
 
+Partimos dunha imaxe do logo do IES ALfredo Brañas en formato .jpg.
+
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Logo_IES_AlfredoBranas.jpeg)
+
+Esta imaxe é preciso convertila a un formato vectorial. Para iso empregamos o programa Inkscape.
 
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Inkscape.png)
 
+O seguinte paso é darlle volume, convertindo a imaxe en 2D nun obxecto en 3D. Estas modificacións facémolas co programa FreeCAD, empregando a ferramenta _extrusión_ e realizando as operacións booleanas de _diferenza_ e _unión_. Finalmente exportamos o arquivo en formato .stl.
+
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_FreeCAD.png)
 
+Abrimos o proxecto co programa Ultimaker Cura, para poder xerar un arquivo coa extensión .gcode (necesario para a impresión).
+
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Cura.png)
+
+Este é o resultado final:
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Chaveiro_foto.jpg)
 
