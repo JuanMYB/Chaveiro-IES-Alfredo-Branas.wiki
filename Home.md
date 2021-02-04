@@ -4,7 +4,7 @@ Partimos dunha imaxe do logo do IES ALfredo Brañas en formato .jpg.
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Logo_IES_AlfredoBranas.jpeg)
 
-Esta imaxe é preciso convertila a un formato vectorial. Para iso empregamos o programa Inkscape.
+Esta imaxe é preciso convertila a un formato vectorial. Para iso empregamos o programa [Inkscape](https://inkscape.org/es/).
 
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Inkscape.png)
