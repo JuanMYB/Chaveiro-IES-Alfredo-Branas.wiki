@@ -12,7 +12,7 @@ Esta imaxe é preciso convertila a un formato vectorial. Para iso empregamos o p
 O seguinte paso é darlle volume, convertindo a imaxe en 2D nun obxecto en 3D. Estas modificacións facémolas co programa [FreeCAD](https://www.freecadweb.org/), empregando a ferramenta _extrusión_ e realizando as operacións booleanas de _diferenza_ e _unión_. Finalmente exportamos o arquivo en formato .stl.
 
 
-![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_FreeCAD.png)
+![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Captura_FreeCAD.png)
 
 Abrimos o proxecto co programa [Ultimaker Cura](https://ultimaker.com/es/software/ultimaker-cura), para poder xerar un arquivo coa extensión .gcode (necesario para a impresión).
 
