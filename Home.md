@@ -14,7 +14,7 @@ O seguinte paso é darlle volume, convertindo a imaxe en 2D nun obxecto en 3D. E
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_FreeCAD.png)
 
-Abrimos o proxecto co programa [Cura](https://ultimaker.com/es/software/ultimaker-cura). Cura é unha aplicación deseñada para impresoras 3D, na que se poden modificar os parámetros de impresión e despois transformarlos a código G.
+Abrimos o proxecto co programa [Cura](https://ultimaker.com/es/software/ultimaker-cura). Cura é unha aplicación deseñada para impresoras 3D, na que se poden modificar os parámetros de impresión e despois transformalos a código G.
 
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Cura.png)
