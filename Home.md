@@ -19,7 +19,7 @@ Abrimos o proxecto co programa [Cura](https://ultimaker.com/es/software/ultimake
 
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Cura.png)
 
-[Fai click aquí para ver en YouTube o vídeo da impresión](https://www.youtube.com/watch?v=ZWUwT0DY0yE&ab_channel=JuanManuelYa%C3%B1ez)
+![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_YouTube.png)(https://www.youtube.com/watch?v=ZWUwT0DY0yE&ab_channel=JuanManuelYa%C3%B1ez)
 
 Este é o resultado final:
 
