@@ -16,7 +16,10 @@ O seguinte paso é darlle volume, convertindo a imaxe en 2D nun obxecto en 3D. E
 
 Abrimos o proxecto co programa [Cura](https://ultimaker.com/es/software/ultimaker-cura). Cura é unha aplicación deseñada para impresoras 3D, na que se poden modificar os parámetros de impresión e despois transformarlos a código G.
 
+
 ![](https://github.com/JuanMYB/Chaveiro-IES-Alfredo-Branas/blob/main/Imaxes/Captura_Cura.png)
+
+[Fai click aquí para ver en YouTube o vídeo da impresión](https://www.youtube.com/watch?v=ZWUwT0DY0yE&ab_channel=JuanManuelYa%C3%B1ez)
 
 Este é o resultado final:
 
